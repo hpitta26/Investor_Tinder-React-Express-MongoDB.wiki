@@ -1,4 +1,4 @@
-## Images of current App
+## Images of Current App:
 
 ### Home Page:
 
