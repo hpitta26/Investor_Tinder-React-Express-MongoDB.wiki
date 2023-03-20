@@ -33,3 +33,9 @@
 ### Investment Form Page:
 
 <img src="https://github.com/hpitta26/Investor_Tinder-React-Express-MongoDB/blob/master/public/images/Investment-Form-Page.png" alt="Investment Form Page" width=50%>
+
+***
+
+### Info Page:
+
+<img src="https://github.com/hpitta26/Investor_Tinder-React-Express-MongoDB/blob/master/public/images/Info-Page.png" alt="Info Page" width=50%>
